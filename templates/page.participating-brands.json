@@ -101,14 +101,6 @@
             "brand_url": "https://chemicalguys.com"
           }
         },
-        "current_brand_TnpTR4": {
-          "type": "current_brand",
-          "settings": {
-            "brand_name": "Fresh Clean Threads",
-            "brand_logo": "shopify://shop_images/fctlogo.jpg",
-            "brand_url": "https://freshcleantees.com"
-          }
-        },
         "current_brand_Nmmx7E": {
           "type": "current_brand",
           "settings": {
@@ -156,14 +148,6 @@
             "brand_name": "SunFrog",
             "brand_logo": "shopify://shop_images/sunfroglogo.jpg",
             "brand_url": "https://sunfrog.com"
-          }
-        },
-        "current_brand_6EEcmP": {
-          "type": "current_brand",
-          "settings": {
-            "brand_name": "Onsen",
-            "brand_logo": "shopify://shop_images/onsenlogo.jpg",
-            "brand_url": "https://onsentowel.com"
           }
         },
         "current_brand_wpbgUP": {
@@ -305,14 +289,12 @@
       },
       "block_order": [
         "current_brand_n9MMh3",
-        "current_brand_TnpTR4",
         "current_brand_Nmmx7E",
         "current_brand_by7cAQ",
         "current_brand_paVtTK",
         "current_brand_fWaezD",
         "current_brand_8q8FXb",
         "current_brand_MBAJ8n",
-        "current_brand_6EEcmP",
         "current_brand_wpbgUP",
         "current_brand_nixMhj",
         "current_brand_zMfcF6",
