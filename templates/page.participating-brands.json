@@ -93,157 +93,29 @@
     "participating_brands_grid_jqzcDq": {
       "type": "participating-brands-grid",
       "blocks": {
-        "current_brand_n9MMh3": {
+        "current_brand_qmcFHy": {
           "type": "current_brand",
           "settings": {
-            "brand_name": "Chemical Guys",
-            "brand_logo": "shopify://shop_images/chemguyslogo.svg",
-            "brand_url": "https://chemicalguys.com"
+            "brand_name": "Betsey's Boutique",
+            "brand_logo": "shopify://shop_images/betseyslogo.png",
+            "brand_url": "https://shopbetseys.com"
           }
         },
-        "current_brand_Nmmx7E": {
+        "current_brand_RM6PFL": {
           "type": "current_brand",
           "settings": {
-            "brand_name": "Caden Lane",
-            "brand_logo": "shopify://shop_images/cadenlanelogo.webp",
-            "brand_url": "https://cadenlane.com"
+            "brand_name": "Cloud 9 Giveaways",
+            "brand_logo": "shopify://shop_images/cloud9logo.png",
+            "brand_url": "https://cloud9aviation.org/"
           }
         },
-        "current_brand_by7cAQ": {
-          "type": "current_brand",
-          "settings": {
-            "brand_name": "Atari",
-            "brand_logo": "shopify://shop_images/atarilogo.jpg",
-            "brand_url": "https://atari.com"
-          }
-        },
-        "current_brand_paVtTK": {
-          "type": "current_brand",
-          "settings": {
-            "brand_name": "Sterling Forever",
-            "brand_logo": "shopify://shop_images/sflogo.png",
-            "brand_url": "https://sterlingforever.com"
-          }
-        },
-        "current_brand_fWaezD": {
+        "current_brand_KtJaFz": {
           "type": "current_brand",
           "disabled": true,
           "settings": {
-            "brand_name": "Bearaby",
-            "brand_logo": "shopify://shop_images/bearabylogo2.jpg",
-            "brand_url": "https://bearaby.com"
-          }
-        },
-        "current_brand_8q8FXb": {
-          "type": "current_brand",
-          "settings": {
-            "brand_name": "Laura Geller",
-            "brand_logo": "shopify://shop_images/Laura_Geller_Logo.jpg",
-            "brand_url": "https://laurageller.com"
-          }
-        },
-        "current_brand_MBAJ8n": {
-          "type": "current_brand",
-          "settings": {
-            "brand_name": "SunFrog",
-            "brand_logo": "shopify://shop_images/sunfroglogo.jpg",
-            "brand_url": "https://sunfrog.com"
-          }
-        },
-        "current_brand_wpbgUP": {
-          "type": "current_brand",
-          "settings": {
-            "brand_name": "Whiskey Road Hat C0",
-            "brand_logo": "shopify://shop_images/wrlogo2.avif",
-            "brand_url": "https://whiskeyroadhatco.com"
-          }
-        },
-        "current_brand_nixMhj": {
-          "type": "current_brand",
-          "settings": {
-            "brand_name": "ForeverWick",
-            "brand_logo": "shopify://shop_images/foreverwicklogo.jpg",
-            "brand_url": "https://foreverwickcandle.com"
-          }
-        },
-        "current_brand_zMfcF6": {
-          "type": "current_brand",
-          "settings": {
-            "brand_name": "Everyman",
-            "brand_logo": "shopify://shop_images/everymanlogo.png",
-            "brand_url": "https://everyman.co"
-          }
-        },
-        "current_brand_W4BMjt": {
-          "type": "current_brand",
-          "settings": {
-            "brand_name": "Finish the Fight",
-            "brand_logo": "shopify://shop_images/ftflogo.avif",
-            "brand_url": "https://finishthefight.net"
-          }
-        },
-        "current_brand_YL88aF": {
-          "type": "current_brand",
-          "settings": {
-            "brand_name": "Baerskin Tactical",
-            "brand_logo": "shopify://shop_images/bskinlogo.png",
-            "brand_url": "https://baerskintactical.com"
-          }
-        },
-        "current_brand_mfPy8B": {
-          "type": "current_brand",
-          "settings": {
-            "brand_name": "Larson Jewelers",
-            "brand_logo": "shopify://shop_images/ljewelers.png",
-            "brand_url": "https://larsonjewelers.com"
-          }
-        },
-        "current_brand_tX9HXp": {
-          "type": "current_brand",
-          "settings": {
-            "brand_name": "Vulcan Pest",
-            "brand_logo": "shopify://shop_images/vulcanlogo.jpg",
-            "brand_url": "https://vulcanpest.com"
-          }
-        },
-        "current_brand_QgWVCn": {
-          "type": "current_brand",
-          "settings": {
-            "brand_name": "Sticker Express",
-            "brand_logo": "shopify://shop_images/stickerexpresslogo.avif",
-            "brand_url": "https://stickerexpress.com"
-          }
-        },
-        "current_brand_yB9Mik": {
-          "type": "current_brand",
-          "settings": {
-            "brand_name": "Portside Giveaways",
-            "brand_logo": "shopify://shop_images/Screenshot_2026-07-16_at_9.14.57_AM.png",
-            "brand_url": "https://portsidegiveaways.com"
-          }
-        },
-        "current_brand_igKrEY": {
-          "type": "current_brand",
-          "settings": {
-            "brand_name": "Overkill Battalion",
-            "brand_logo": "shopify://shop_images/overkilllogo.png",
-            "brand_url": "https://overkillbattalion.com/"
-          }
-        },
-        "current_brand_KapkRY": {
-          "type": "current_brand",
-          "settings": {
-            "brand_name": "Albatross Reserve",
-            "brand_logo": "shopify://shop_images/albatrosslogo.avif",
-            "brand_url": "https://albreserve.com/"
-          }
-        },
-        "current_brand_tgG4zF": {
-          "type": "current_brand",
-          "settings": {
-            "brand_name": "Pulse Fish",
-            "brand_logo": "shopify://shop_images/pulselogo.avif",
-            "brand_url": "https://pulsefish.com"
+            "brand_name": "Lucky Joe's Garage",
+            "brand_logo": "shopify://shop_images/luckyjoeslogo.png",
+            "brand_url": "https://luckyjoesgarage.com"
           }
         },
         "current_brand_EXBnmt": {
@@ -254,28 +126,20 @@
             "brand_url": "https://synisterspeed.com"
           }
         },
+        "current_brand_yB9Mik": {
+          "type": "current_brand",
+          "settings": {
+            "brand_name": "Portside Giveaways",
+            "brand_logo": "shopify://shop_images/Screenshot_2026-07-16_at_9.14.57_AM.png",
+            "brand_url": "https://portsidegiveaways.com"
+          }
+        },
         "current_brand_iJgiDg": {
           "type": "current_brand",
           "settings": {
             "brand_name": "Graveyard Carz",
             "brand_logo": "shopify://shop_images/gyclogo.avif",
             "brand_url": "https://www.gycgiveaways.com/"
-          }
-        },
-        "current_brand_qmcFHy": {
-          "type": "current_brand",
-          "settings": {
-            "brand_name": "Cloud 9 Giveaways",
-            "brand_logo": "shopify://shop_images/cloud9logo.png",
-            "brand_url": "https://cloud9aviation.org/"
-          }
-        },
-        "current_brand_KtJaFz": {
-          "type": "current_brand",
-          "settings": {
-            "brand_name": "Lucky Joe's Garage",
-            "brand_logo": "shopify://shop_images/luckyjoeslogo.png",
-            "brand_url": "https://luckyjoesgarage.com"
           }
         },
         "current_brand_EapLRb": {
@@ -288,29 +152,12 @@
         }
       },
       "block_order": [
-        "current_brand_n9MMh3",
-        "current_brand_Nmmx7E",
-        "current_brand_by7cAQ",
-        "current_brand_paVtTK",
-        "current_brand_fWaezD",
-        "current_brand_8q8FXb",
-        "current_brand_MBAJ8n",
-        "current_brand_wpbgUP",
-        "current_brand_nixMhj",
-        "current_brand_zMfcF6",
-        "current_brand_W4BMjt",
-        "current_brand_YL88aF",
-        "current_brand_mfPy8B",
-        "current_brand_tX9HXp",
-        "current_brand_QgWVCn",
-        "current_brand_yB9Mik",
-        "current_brand_igKrEY",
-        "current_brand_KapkRY",
-        "current_brand_tgG4zF",
-        "current_brand_EXBnmt",
-        "current_brand_iJgiDg",
         "current_brand_qmcFHy",
+        "current_brand_RM6PFL",
         "current_brand_KtJaFz",
+        "current_brand_EXBnmt",
+        "current_brand_yB9Mik",
+        "current_brand_iJgiDg",
         "current_brand_EapLRb"
       ],
       "name": "Brands Grid",
