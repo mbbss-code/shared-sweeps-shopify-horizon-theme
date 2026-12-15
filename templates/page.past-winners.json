@@ -34,6 +34,17 @@
     "past_winners_grid_AQEXeA": {
       "type": "past-winners-grid",
       "blocks": {
+        "winner_UKw7Uh": {
+          "type": "winner",
+          "settings": {
+            "image": "shopify://shop_images/IMG_5276.heic",
+            "name": "Travis H.",
+            "city": "Crawfordsville",
+            "state": "IN",
+            "brand": "Chemical Guys",
+            "prize": "$100,000"
+          }
+        },
         "winner_LyETra": {
           "type": "winner",
           "settings": {
@@ -190,6 +201,7 @@
         }
       },
       "block_order": [
+        "winner_UKw7Uh",
         "winner_LyETra",
         "winner_F7gMbk",
         "winner_rKdNkp",
