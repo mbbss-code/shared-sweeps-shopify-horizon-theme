@@ -96,6 +96,14 @@
         "current_brand_qmcFHy": {
           "type": "current_brand",
           "settings": {
+            "brand_name": "UTV Off-Road",
+            "brand_logo": "shopify://shop_images/utvlogo.avif",
+            "brand_url": "https://utvoffroadmag.com"
+          }
+        },
+        "current_brand_Qf3B8n": {
+          "type": "current_brand",
+          "settings": {
             "brand_name": "Sticky Factory",
             "brand_logo": "shopify://shop_images/Sticky_Factory_1.png",
             "brand_url": "https://www.stickyfactory.com/"
@@ -161,6 +169,7 @@
       },
       "block_order": [
         "current_brand_qmcFHy",
+        "current_brand_Qf3B8n",
         "current_brand_kynEMp",
         "current_brand_RM6PFL",
         "current_brand_KtJaFz",
